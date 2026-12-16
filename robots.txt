@@ -32,4 +32,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://web5.subsidyking.tw/sitemap.xml
+Sitemap: https://10.subsidyking.tw/sitemap.xml
