@@ -43,4 +43,51 @@ details{background:#fff;border:1px solid #f0cfae;border-radius:10px;padding:8px 
 .pls{list-style:none;padding:0;margin:0}.pl{border-top:1px solid #efd3b8;padding:8px 0}
 .pn{display:block;font-size:18px;color:#7a1f12}.pd{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:16px}
 .pbt{white-space:normal}.btag{display:inline-block;background:#fde9d6;border:1px solid #efc27a;border-radius:6px;padding:0 6px;color:#7a1f12;font-weight:700}
-@media (max-width:600px){h1{font-size:24px}.adbox{width:100%}th,td{padding:6px 8px}.stat b{font-size:22px}}
+button.btn{font-size:16px;font-family:inherit;cursor:pointer}
+.filters label{max-width:100%;flex-wrap:wrap}
+.filters select,.filters input[type=search]{max-width:100%;min-width:0}
+.hb-feature{border-left:6px solid #f2b134;background:#fdf0dc}
+.hb-banner{background:#fdf0dc;border:2px solid #f2b134;border-radius:12px;padding:16px;margin:18px 0}
+.hb-banner h3{margin:0 0 8px;color:#7a1f12}
+.hb-hero{background:#fff;border:1px solid #f0cfae;border-top:5px solid #f2b134;border-radius:12px;padding:16px;margin:14px 0}
+.hb-bars{display:flex;flex-direction:column;gap:12px;margin:14px 0}
+.hb-bar-item{background:#fff;border:1px solid #f0cfae;border-radius:10px;padding:12px 14px}
+.hb-bar-item p{margin:6px 0 0}
+.hb-bar-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:6px;font-size:16px}
+.hb-bar-num{color:#7a1f12;font-weight:700;font-size:16px}
+.hb-bar-track{background:#fde9d6;border-radius:999px;height:14px;overflow:hidden}
+.hb-bar-fill{background:#a8321c;height:100%;border-radius:999px}
+.hb-bar-gold{background:#f2b134}
+.hb-pill{background:#fde9d6;color:#7a1f12;border:1px solid #efc27a;border-radius:999px;padding:2px 10px;font-size:16px;font-weight:700}
+.hb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;margin:14px 0}
+.hb-card{background:#fff;border:1px solid #f0cfae;border-top:4px solid #a8321c;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.hb-card h3{margin:0;font-size:19px}
+.hb-card p{margin:0;font-size:16px}
+.hb-metric{color:#7a1f12}
+.hb-jump{font-size:16px;min-height:44px;padding:6px 12px;border-radius:8px;border:1px solid #a8321c;background:#fff8f0;color:#7a1f12;cursor:pointer;font-weight:700}
+.hb-jump:hover{background:#7a1f12;color:#fff}
+.hb-presets{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.hb-preset{font-size:16px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid #a8321c;background:#fff;color:#7a1f12;cursor:pointer;font-weight:700}
+.hb-preset.on,.hb-preset:hover{background:#a8321c;color:#fff}
+.hb-list{display:flex;flex-direction:column;gap:12px;margin:14px 0}
+.hb-item{background:#fff;border:1px solid #f0cfae;border-left:6px solid #a8321c;border-radius:12px;padding:14px 16px}
+.hb-item-top{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:8px}
+.hb-item-top h3{margin:0;font-size:19px;color:#4a170c}
+.hb-no{background:#7a1f12;color:#fff;border-radius:8px;padding:2px 8px;font-size:16px;font-weight:700}
+.hb-badges{display:flex;flex-wrap:wrap;gap:6px}
+.hb-tag{background:#fde9d6;color:#4a170c;border:1px solid #efc27a;border-radius:8px;padding:2px 10px;font-size:16px;font-weight:700}
+.hb-tag-gold{background:#f2b134;color:#2b1a14;border-color:#d9a77f}
+.hb-tag-red{background:#a8321c;color:#fff;border-color:#7a1f12}
+.hb-meta{display:flex;flex-wrap:wrap;gap:4px 16px;margin:6px 0;font-size:16px;color:#2b1a14}
+.hb-intro{margin:8px 0;font-size:16px;color:#2b1a14}
+.hb-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:16px}
+.hb-chip{background:#fdf0dc;color:#4a170c;border:1px solid #efd3b8;border-radius:6px;padding:2px 8px;font-size:16px}
+@media print{
+  .no-print,.menu,.adbox,.btns,.filters,.hb-presets,.hb-jump,footer{display:none!important}
+  body{background:#fff;color:#000;font-size:16px}
+  .mast{background:#fff;color:#000;border-bottom:2px solid #7a1f12}
+  .logo,.logo small{color:#000}
+  .hb-item,.hb-card,.hb-bar-item,.stat{break-inside:avoid;border:1px solid #d9a77f}
+  a{color:#000;text-decoration:underline}
+}
+@media (max-width:600px){h1{font-size:24px}.adbox{width:100%}th,td{padding:6px 8px}.stat b{font-size:22px}.hb-grid{grid-template-columns:1fr}.filters label{width:100%}.filters select,.filters input[type=search]{width:100%}}
