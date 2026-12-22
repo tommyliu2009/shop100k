@@ -82,6 +82,10 @@ button.btn{font-size:16px;font-family:inherit;cursor:pointer}
 .hb-intro{margin:8px 0;font-size:16px;color:#2b1a14}
 .hb-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:16px}
 .hb-chip{background:#fdf0dc;color:#4a170c;border:1px solid #efd3b8;border-radius:6px;padding:2px 8px;font-size:16px}
+.pv{background:#fff;border:1px solid #f0cfae;border-top:6px solid #a8321c;border-radius:14px;padding:4px 18px 16px;margin:22px 0}
+.pv h2{margin-top:14px}
+.pv-steps{padding-left:1.4em;margin:10px 0}.pv-steps li{margin:6px 0;padding-left:4px}
+.pv-steps li::marker{color:#7a1f12;font-weight:700}
 @media print{
   .no-print,.menu,.adbox,.btns,.filters,.hb-presets,.hb-jump,footer{display:none!important}
   body{background:#fff;color:#000;font-size:16px}
